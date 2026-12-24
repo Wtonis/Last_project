@@ -31,19 +31,4 @@ public abstract class Figure implements Comparable<Figure> {
         return type.getName();
     }
 
-    @Override
-    public boolean equals(Object obj) {
-        if (obj == null || getClass() != obj.getClass()) {
-            return false;
-        }
-
-        Figure figure = (Figure) obj;
-
-        return type == figure.type;
-    }
-
-    @Override
-    public int hashCode() {
-        return getName().hashCode();
-    }
 }

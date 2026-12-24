@@ -27,24 +27,4 @@ public class Rectangle extends Figure {
                 + ", высота = " + height;
     }
 
-    @Override
-    public boolean equals(Object obj) {
-        if (!super.equals(obj)) {
-            return false;
-        }
-
-        Rectangle rectangle = (Rectangle) obj;
-
-        return width == rectangle.width
-                && height == rectangle.height;
-    }
-
-    @Override
-    public int hashCode() {
-        int result = super.hashCode();
-        result = 31 * result + Double.hashCode(width);
-        result = 31 * result + Double.hashCode(height);
-
-        return result;
-    }
 }

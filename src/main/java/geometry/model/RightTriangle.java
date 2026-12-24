@@ -27,23 +27,4 @@ public class RightTriangle extends Figure {
                 + ", катет b = " + b;
     }
 
-    @Override
-    public boolean equals(Object obj) {
-        if (!super.equals(obj)) {
-            return false;
-        }
-
-        RightTriangle triangle = (RightTriangle) obj;
-
-        return a == triangle.a && b == triangle.b;
-    }
-
-    @Override
-    public int hashCode() {
-        int result = super.hashCode();
-        result = 31 * result + Double.hashCode(a);
-        result = 31 * result + Double.hashCode(b);
-
-        return result;
-    }
 }
